@@ -1,38 +1,57 @@
 import java.util.Scanner;
-
-
-void main() {
-    Scanner input = new Scanner(System.in);
-    int opcion = 0;
-    int subopcion = 0;
-    int subsubopcion = 0;
-    int maxSub = 0;
-    String respuesta = "no";
-
-    while (opcion < 1 || opcion > 2) {
-        System.out.println("Menú: ");
-        System.out.println("1.Cautividad");
-        System.out.println("2.Llibertad");
-        opcion = input.nextInt();
-    }
+public static void main(String[] args) {
+    Scanner llegir = new Scanner(System.in);
+    String paisos = new String("Alemanya, França, Espanya, Portugal, Regne Unit, EEUU");
+    String Zoos = new String("Zoo berlin, Tierpark berlin, Zoo paris, Zoo de cerza, Zoo barcelona, Zoo madrid, Zoo lisboa, Zoo londres, Yorkshire wildlife park, San diego Zoo, Bronx Zoo, Columbus Zoo and Aquarium, Brookfield Zoo, Toledo Zoo");
+    System.out.println("1. Cautivitat");
+    System.out.println("2. Llibertat");
+    System.out.print("La teva opció: ");
+    int opcion = llegir.nextInt();
 
     if (opcion == 1) {
-        maxSub = 2;
-    } else if (opcion == 2) {
-        maxSub = 5;
-    }
-    while (subopcion < 1 || subopcion > maxSub) {
+        System.out.println("on vols anar");
+        System.out.println("1. Pais");
+        System.out.println("2. Nom de l'animal");
+        System.out.println("3. animals recent nascut");
+        System.out.print("La teva opció: ");
+
         if (opcion == 1) {
-            System.out.println("1.Pais");
-            System.out.println("2.Nom");
-            System.out.println("3.Recent nascuts");
-        } else if (opcion == 2) {
-            System.out.println("1.Menjar");
-            System.out.println("2.Areeas on habiten");
-            System.out.println("3.Comportament");
-            System.out.println("4.Perills a la seva supervivencia");
-            System.out.println("5.Test");
+            opcion = llegir.nextInt();
+            System.out.println("c");
+            if (opcion == 2) {
+                opcion = llegir.nextInt();
+                System.out.println("b");
+            }
+            if (opcion == 3) {
+                opcion = llegir.nextInt();
+                System.out.println("a");
+            }
         }
-        subopcion = input.nextInt();
+    } else if (opcion == 2) {
+        System.out.println("on vols anar");
+        System.out.println("1. Que Menjen?");
+        System.out.println("2. On Habiten?");
+        System.out.println("3. Com es Comporten");
+        System.out.println("4. Perills per la Especie");
+        System.out.print("La teva opció: ");
+        opcion = llegir.nextInt();
+        if (opcion == 1) {
+            opcion = llegir.nextInt();
+            System.out.println("Principalment foques peró també poden menjar peixos i carronya de balenes encallades");
+            if (opcion == 2) {
+                opcion = llegir.nextInt();
+                System.out.println("Principalment al Polt Nort");
+            }
+            if (opcion == 3) {
+                opcion = llegir.nextInt();
+                System.out.println("Son animals solitaris i excel·lent depredadors i nadados i extremadament aggressius");
+            }
+            if (opcion == 4) {
+                opcion = llegir.nextInt();
+                System.out.println("La pèrdua de gel marí a causa del cambi climàtic");
+            } else {
+                System.out.println("Opción no válida");
+            }
+        }
     }
 }
